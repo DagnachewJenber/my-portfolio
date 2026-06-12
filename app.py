@@ -1,3 +1,7 @@
+# UPDATE THESE TWO PATHS AT THE TOP OF YOUR APP.PY FILE:
+DATABASE = "/opt/render/project/src/data_disk/database.db"
+UPLOAD_FOLDER = "/opt/render/project/src/data_disk/static/uploads"
+
 from flask import Flask, render_template, request, redirect, url_for, flash, session
 from werkzeug.security import generate_password_hash, check_password_hash
 from werkzeug.utils import secure_filename
